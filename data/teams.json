@@ -1,0 +1,30 @@
+[
+  {
+    "id": "infrastructure",
+    "name": "Infrastructure"
+  },
+  {
+    "id": "frontend",
+    "name": "Frontend"
+  },
+  {
+    "id": "backend",
+    "name": "Backend"
+  },
+  {
+    "id": "auth",
+    "name": "Auth"
+  },
+  {
+    "id": "mobile",
+    "name": "Mobile"
+  },
+  {
+    "id": "marketing",
+    "name": "Marketing"
+  },
+  {
+    "id": "dashboard",
+    "name": "Dashboard"
+  }
+]

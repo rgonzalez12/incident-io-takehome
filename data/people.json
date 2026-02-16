@@ -1,0 +1,114 @@
+[
+  {
+    "id": "john-doe",
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "team": "infrastructure",
+    "product": "cloud-compute"
+  },
+  {
+    "id": "jane-smith",
+    "name": "Jane Smith",
+    "email": "jane.smith@example.com",
+    "team": "infrastructure",
+    "product": "cloud-compute"
+  },
+  {
+    "id": "carlos-gomez",
+    "name": "Carlos Gomez",
+    "email": "carlos.gomez@example.com",
+    "team": "frontend",
+    "product": "user-dashboard"
+  },
+  {
+    "id": "aisha-khan",
+    "name": "Aisha Khan",
+    "email": "aisha.khan@example.com",
+    "team": "backend",
+    "product": "user-dashboard"
+  },
+  {
+    "id": "emilia-rossi",
+    "name": "Emilia Rossi",
+    "email": "emilia.rossi@example.com",
+    "team": "infrastructure",
+    "product": "monitoring-system"
+  },
+  {
+    "id": "liam-oconnor",
+    "name": "Liam O'Connor",
+    "email": "liam.o'connor@example.com",
+    "team": "infrastructure",
+    "product": "monitoring-system"
+  },
+  {
+    "id": "mia-muller",
+    "name": "Mia Müller",
+    "email": "mia.müller@example.com",
+    "team": "auth",
+    "product": "authentication-service"
+  },
+  {
+    "id": "noah-kim",
+    "name": "Noah Kim",
+    "email": "noah.kim@example.com",
+    "team": "mobile",
+    "product": "mobile-app-ui"
+  },
+  {
+    "id": "sofia-garcia",
+    "name": "Sofia García",
+    "email": "sofia.garcía@example.com",
+    "team": "auth",
+    "product": "authentication-service"
+  },
+  {
+    "id": "lucas-silva",
+    "name": "Lucas Silva",
+    "email": "lucas.silva@example.com",
+    "team": "infrastructure",
+    "product": "container-orchestration"
+  },
+  {
+    "id": "isabella-nguyen",
+    "name": "Isabella Nguyen",
+    "email": "isabella.nguyen@example.com",
+    "team": "infrastructure",
+    "product": "container-orchestration"
+  },
+  {
+    "id": "oliver-brown",
+    "name": "Oliver Brown",
+    "email": "oliver.brown@example.com",
+    "team": "marketing",
+    "product": "marketing-website"
+  },
+  {
+    "id": "chloe-zhang",
+    "name": "Chloe Zhang",
+    "email": "chloe.zhang@example.com",
+    "team": "mobile",
+    "product": "mobile-notification"
+  },
+  {
+    "id": "emma-wilson",
+    "name": "Emma Wilson",
+    "email": "emma.wilson@example.com",
+    "team": "dashboard",
+    "product": "customer-portal"
+  },
+  {
+    "id": "daniel-chen",
+    "name": "Daniel Chen",
+    "email": "daniel.chen@example.com",
+    "team": "dashboard",
+    "product": "customer-portal"
+  },
+  {
+    "id": "charlotte-walker",
+    "name": "Charlotte Walker",
+    "email": "charlotte.walker@example.com",
+    "team": "dashboard",
+    "product": "feature-flag-service"
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "id": "cloud-compute",
+    "name": "Cloud Compute",
+    "teams": [
+      "infrastructure"
+    ]
+  },
+  {
+    "id": "user-dashboard",
+    "name": "User Dashboard",
+    "teams": [
+      "frontend",
+      "backend"
+    ]
+  },
+  {
+    "id": "monitoring-system",
+    "name": "Monitoring System",
+    "teams": [
+      "infrastructure"
+    ]
+  },
+  {
+    "id": "authentication-service",
+    "name": "Authentication Service",
+    "teams": [
+      "auth"
+    ]
+  },
+  {
+    "id": "mobile-app-ui",
+    "name": "Mobile App UI",
+    "teams": [
+      "mobile"
+    ]
+  },
+  {
+    "id": "container-orchestration",
+    "name": "Container Orchestration",
+    "teams": [
+      "infrastructure"
+    ]
+  },
+  {
+    "id": "marketing-website",
+    "name": "Marketing Website",
+    "teams": [
+      "marketing"
+    ]
+  },
+  {
+    "id": "mobile-notification",
+    "name": "Mobile Notification",
+    "teams": [
+      "mobile"
+    ]
+  },
+  {
+    "id": "customer-portal",
+    "name": "Customer Portal",
+    "teams": [
+      "dashboard"
+    ]
+  },
+  {
+    "id": "feature-flag-service",
+    "name": "Feature Flag Service",
+    "teams": [
+      "dashboard"
+    ]
+  }
+]
